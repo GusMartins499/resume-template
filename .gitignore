@@ -37,3 +37,6 @@ Desktop.ini
 Thumbs.db
 .Spotlight-V100
 .Trashes
+
+# --- Job applications (tailored resumes, cover letters, tracker) ---
+applications/
